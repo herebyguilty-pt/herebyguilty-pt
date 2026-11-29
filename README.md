@@ -118,6 +118,11 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <td>liking mepad and toipad wayyyyy too much <br> for robbing all the meeple stores <br> by stealing the mepads</td>
           <td>With chance of parole.</td>
         </tr>
+          <td><a href="https://github.com/VICGENT">@VICGENT</a></td>
+          <td>hvaing ONE star in popularity<br>being too cute</td>
+          <td>With zero chance of parole.</td>
+        </tr>
+        </tr>
           <td><a href="https://github.com/salt2465">@USERNAME</a></td>
           <td>N/A <br> N/A</td>
           <td>With [REDACTED] of parole.</td>
@@ -211,9 +216,9 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <th><b>⚖️ With...</b></th>
         </tr>
         <tr>
-          <td><a href="https://github.com/salt2465">@USERNAME</a></td>
-          <td>N/A <br> N/A</td>
-          <td>With [REDACTED] of parole.</td>
+          <td><a href="https://github.com/Vampiricsorrow">@Vampiricsorrow</a></td>
+          <td>kinning wpnz too much<br>exploding peoples houses</td>
+          <td>With zero chance of parole.</td>
         </tr>
         <tr>
         <tr>
