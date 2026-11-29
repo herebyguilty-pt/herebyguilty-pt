@@ -182,6 +182,11 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <td>Writing peak oc lore <br> Being too cool</td>
           <td>With zero chance of parole.</td>
         </tr>
+        </tr>
+          <td><a href="https://github.com/gambling-addict">@gambling-addict</a></td>
+          <td>for being too obsessed with platypuses<br>being sooo innocent and adorable</td>
+          <td>With zero chance of parole.</td>
+        </tr>
         <tr>
           <td><a href="https://github.com/salt2465">@USERNAME</a></td>
           <td>N/A <br> N/A</td>
