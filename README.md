@@ -188,6 +188,11 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <td>With zero chance of parole.</td>
         </tr>
         <tr>
+          <td><a href="https://github.com/haIImarkcards">@haIImarkcards</a></td>
+          <td>Being the CEO of Newbuck and Hoopbird and <br>feeding those who disobey him to the violent<br>starving pack of shmoops/green kitties</td>
+          <td>With zero chance of parole.</td>
+        </tr>
+        <tr>
           <td><a href="https://github.com/salt2465">@USERNAME</a></td>
           <td>N/A <br> N/A</td>
           <td>With zero chance of parole.</td>
