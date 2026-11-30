@@ -193,6 +193,11 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <td>With zero chance of parole.</td>
         </tr>
         <tr>
+          <td><a href="https://github.com/NocturnalWhisper">@NocturnalWhisper</a></td>
+          <td>likes Skid's Dad better than their other oshis<br>having two of their crewmates enter the Banlands <br>of pt</td>
+          <td>With zero chance of parole.</td>
+        </tr>
+        <tr>
           <td><a href="https://github.com/salt2465">@USERNAME</a></td>
           <td>N/A <br> N/A</td>
           <td>With zero chance of parole.</td>
