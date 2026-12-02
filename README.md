@@ -203,6 +203,11 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <td>With zero chance of parole.</td>
         </tr>
         <tr>
+          <td><a href="https://github.com/Bloodybeautiful">@Bloodybeautiful</a></td>
+          <td>Being obsessed with dead poets society<br>LARPING All the dc movies we give him</td>
+          <td>With zero chance of parole.</td>
+        </tr>
+        <tr>
           <td><a href="https://github.com/salt2465">@USERNAME</a></td>
           <td>N/A <br> N/A</td>
           <td>With zero chance of parole.</td>
