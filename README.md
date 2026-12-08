@@ -69,6 +69,10 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <td>With chance of parole.</td>
         </tr>
         <tr>
+          <td><a href="https://github.com/fnafslop">@fnafslop</a></td>
+          <td>being slow as fuck<br>arson</td>
+          <td>With chance of parole.</td>
+        </tr>
           <td><a href="https://github.com/salt2465">@USERNAME</a></td>
           <td>N/A <br> N/A</td>
           <td>With [REDACTED] of parole.</td>
