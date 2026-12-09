@@ -78,6 +78,11 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <td>With chance of parole.</td>
         </tr>
         </tr>
+          <td><a href="https://github.com/bloodandhorror">@bloodandhorror</a></td>
+          <td>being obsessed with AND ONE<br>not giving us air to breath in their<br> velocity😭😭😭😭</td>
+          <td>With zero chance of parole.</td>
+        </tr>
+        </tr>
           <td><a href="https://github.com/salt2465">@USERNAME</a></td>
           <td>N/A <br> N/A</td>
           <td>With [REDACTED] of parole.</td>
