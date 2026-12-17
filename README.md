@@ -83,6 +83,15 @@ Each nominee must only have up to two custom awards <i>(or in this case, charges
           <td>With zero chance of parole.</td>
         </tr>
         </tr>
+          <td><a href="https://github.com/witchinghourx">@witchinghourx</a></td>
+          <td>eating tangerines to extinction<br>being Italian</td>
+          <td>With zero chance of parole.</td>
+        </tr>
+        </tr>
+          <td><a href="https://github.com/TheLongLongHoliday">@TheLongLongHoliday</a></td>
+          <td>being obsessed with Star Trek too much<br>laptop dying midgame</td>
+          <td>With zero chance of parole.</td>
+        </tr>
           <td><a href="https://github.com/salt2465">@USERNAME</a></td>
           <td>N/A <br> N/A</td>
           <td>With [REDACTED] of parole.</td>
